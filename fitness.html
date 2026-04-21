@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+    <head> 
+      <title> Food & Fitness</title> 
+      <meta charset=""UTF-8> 
+       <link rel="stylesheet" href="style.css">     
+        <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+     
+     
+      </head>       
+<body>
+  <div id="cover">
+        <header>      
+            <h1> Food & Fitness</h1>
+        </header>
+      <nav>
+          <ul>
+           <li> <a href="index.html">Home</a> </li> 
+           <li> <a href="Fitness.html">Fitness</a> </li> 
+           <li> <a href="food.html">Food</a> </li> 
+           <li> <a href="registration.html">Registration</a> </li> 
+        </ul>
+        </nav>
+        <div id="fitnessimg">
+            
+  </div>
+       
+  <main>
+      <h2> Fitness Guidance</h2>
+      <table border="1" id="scheduleTable">
+    <tr>
+        <th>Exercise</th>
+        <th>Description</th>
+        <th>Time</th>
+        <th>Price</th>
+    </tr>
+</table>
+
+<script>
+    var Exercise = ["Yoga for All", "Advanced Yoga", "Zumba", "Meditation"];
+
+    var Description = [
+        "Beginner's yoga, anyone can participate",
+        "Intermediate and advanced level yoga",
+        "Open to all, you don't need to be a dancer",
+        "Open to all, come and get inner peace when you start your day"
+    ];
+
+    var Times = ["4-5pm", "5-6pm", "6-7pm", "6-6:30am"];
+    var Prices = ["$60", "$90", "$40", "$25"];
+
+    const table = document.getElementById("scheduleTable");
+
+    for (let i = 0; i < Exercise.length; i++) {
+        let row = table.insertRow();
+
+        row.insertCell(0).innerHTML = Exercise[i];
+        row.insertCell(1).innerHTML = Description[i];
+        row.insertCell(2).innerHTML = Times[i];
+        row.insertCell(3).innerHTML = Prices[i];  
+    }
+</script>
+
+      <table>
+  <tr>
+    <td>
+      <script>
+        document.write(Exercise[0]);
+      </script>
+    </td>
+    <td>
+      <script>
+        document.write(Description[0]);
+      </script>
+    </td>
+    <td>
+      <script>
+        document.write(Times[0]);
+      </script>
+    </td>
+
+    <td>
+      <script>
+        document.write(Prices[0]);
+      </script>
+    </td>
+  </tr>
+</table>
+
+
+      <dl>
+      <section>   
+      <dt><strong> What services we offer in the Fitness center?</strong></dt>
+      <dd> We offer Yoga classe, Pranayama classes, Mediation classes and Zumba dance classes</dd>
+      </section>
+      <section>
+      <dt><strong> Do I need any pre-training to join the classes?</strong></dt>
+      <dd>No, you don't need any pre-training to join the classes. We offefr three levels of trainings 
+          for each classes, Brginners, Intermediate and Advance based on your needs.</dd>
+      </section>
+      <section>
+          <dt><strong>Do you offefr online classes?</strong></dt>
+      <dd>We do offer online classes based on your schedules</dd>
+      </section>
+    </dl> 
+    </main>
+            
+      <footer>
+      <i><small> Copyright @ 2025 Food & Fitness <br>
+        <a href="mailto:mvimalcruz@georgiasouthern.edu">mvimalcruz@georgiasouthern.edu</a></small></i>
+      </footer> 
+      </div>
+</body>
+
+</html>
+
+
+    
+
+
+
+
+
